@@ -1,0 +1,132 @@
+\documentclass[]{ciiima}
+
+\title{Example Article Template for "Congreso Internacional en Innovación, Ingeniería y Matemáticas Aplicadas"}
+
+\author[1]{*First Author}
+\author[2]{Second Author}
+\affil[1]{Name of organization (of Affiliation), City and Country of first author}
+\affil[2]{Name of organization (of Affiliation), City and Country of second author}
+
+\corrauthor{Corresponding author email: corrauthor@CIIIMA.com} 
+
+\keywords{Keyword 1, Keyword 2, Keyword 3}
+
+\begin{abstract}
+This section provides a concise summary of the work presented in the article, describing the main objective, the methodology applied, and the most relevant results obtained during the research process. It should briefly explain the procedures carried out, the analysis performed, and the conclusions derived from the study, emphasizing the scientific or technological contribution within the field of engineering. The abstract must be written clearly and objectively, allowing readers to quickly understand the purpose and importance of the research. The total length of this section should not exceed 300 words, in accordance with the CIIIMA formatting requirements.
+\end{abstract}
+
+\begin{document}
+	
+	\flushbottom
+	\maketitle
+	\thispagestyle{empty}
+	
+	\section{Introduction}
+	
+This paper was prepared following the formatting and structural guidelines established for the CIIIMA Congress, ensuring consistency and clarity in scientific and technical communication. The work was developed within the Laboratorio de Simulación y Modelado Matemático at the Instituto Tecnológico de Morelia, where research focuses on mathematical modeling, simulation, and computational analysis applied to engineering systems.
+The template provides a standardized framework for authors to present their research in a clear and professional manner, facilitating the integration of equations, figures, tables, and references according to academic standards. It has been adapted to ensure:
+(1) proper alignment with the CIIIMA publication format,
+(2) ease of document preparation for authors, and
+(3) uniformity and readability across all accepted papers.
+This structure is intended to assist researchers in presenting their results effectively, whether involving numerical simulations, experimental validation, or theoretical modeling. Authors are encouraged to use this template as a base for documenting their contributions to the congress proceedings.
+	
+\section{Materials and Methods}
+
+This section describes the overall approach, resources, and procedures used in the study, emphasizing clarity, reproducibility, and professional presentation. It integrates materials, theoretical models, computational or experimental procedures, and data analysis into a coherent workflow.
+
+\subsection{Materials}
+The materials subsection summarizes the general resources used, without specifying brands or models, making it adaptable to different research contexts:
+
+\begin{itemize}[noitemsep]
+	\item Hardware and laboratory equipment for data acquisition.
+	\item Software or programming environments for modeling, simulation, or data analysis.
+	\item Datasets, measurement instruments, or computational resources.
+\end{itemize}
+
+\subsection{Methodology}
+This subsection explains how the materials were applied to achieve the research objectives. It includes the theoretical framework, procedures, and data analysis.
+
+\subsubsection{Theoretical Framework or Model}
+The study may involve general theoretical models or equations. Equations should be numbered sequentially and referenced throughout the article. For example, a discrete-time system can be represented as:
+\begin{equation}
+	y[n] = a_1 y[n-1] + a_2 y[n-2] + b_0 x[n] + b_1 x[n-1]
+	\label{eq:general_model}
+\end{equation}
+
+Where:  
+\begin{itemize}[noitemsep]
+	\item $y[n]$ is the system output at step $n$.
+	\item $x[n]$ is the system input at step $n$.
+	\item $a_1, a_2, b_0, b_1$ are coefficients representing system parameters.
+\end{itemize}
+
+\subsubsection{Figures}
+Figures are used to illustrate experimental setups, workflows, or conceptual diagrams. They must be centered, numbered, and include captions. For example, Figure~\ref{fig:LOGO} shows the logo for this congress:
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.45\textwidth]{CIIIMA.png}
+	\caption{CIIIMA Logo}
+	\label{fig:LOGO}
+\end{figure}
+
+\subsubsection{Tables}
+Tables summarize key parameters, results, or configurations. They should have a title above and be numbered sequentially. For example, Table~\ref{tab:general} presents general variables and their description:
+
+\begin{table}[H]
+	\centering
+	\caption{Example of a table presenting key parameters.}
+	\begin{tabular}{|c|c|}
+		\hline
+		\textbf{Parameter} & \textbf{Description} \\ \hline
+		Variable 1 & Definition or unit \\ \hline
+		Variable 2 & Definition or unit \\ \hline
+	\end{tabular}
+	\label{tab:general}
+\end{table}
+
+\subsubsection{Code or Pseudocode}
+Code snippets or pseudocode illustrate algorithms, processing steps, or computational methods. They should be presented using \texttt{verbatim} or similar environments. For example:
+
+\begin{verbatim}
+	% Example pseudocode for data processing
+	for each sample in dataset:
+	apply preprocessing
+	calculate metrics
+	end
+\end{verbatim}
+
+\subsubsection{Procedures and Data Analysis}
+Procedures describe the workflow from data acquisition to analysis. Steps can be listed to clarify the sequence:
+
+\begin{enumerate}[noitemsep]
+	\item Prepare experimental or computational setup.
+	\item Execute simulations or measurements.
+	\item Analyze data and summarize findings.
+\end{enumerate}
+
+This integrated approach demonstrates the relationship between materials, theoretical models, figures, tables, code, and analysis, ensuring clarity, reproducibility, and a professional presentation suitable for the CIIIMA Congress.
+
+	
+\section{Results}
+
+This section presents the main outcomes of the study in a clear and structured way. The results should be described in a logical order that reflects the methodology, highlighting the most relevant findings. Emphasis should be placed on \textbf{quantitative and qualitative observations}, trends, and patterns identified during the analysis. 
+
+The text should interpret the data, comparing it to expected results or theoretical predictions, and pointing out any significant deviations or confirmations. It is also appropriate to highlight the reliability and reproducibility of the results obtained, demonstrating how the methodology effectively addresses the objectives outlined in the introduction.
+
+\section{Conclusion}
+
+The conclusion section summarizes the key contributions and findings of the study, emphasizing their \textbf{scientific, technological, or practical significance}. It should provide a concise synthesis of what was achieved, highlighting the main insights derived from the results.
+
+This section may also discuss the broader implications of the work, including potential applications, limitations, and recommendations for future research. The conclusion should reinforce the relevance of the study within the context of the field and provide a clear take-home message for readers.
+
+\section{References and Citations}
+References should be stored in a separate BibTeX file, for example \texttt{references.bib}. To cite a source, use \texttt{\textbackslash citep\{key\}} in the text. For example:\\
+
+This template was developed by Professor Juan David López-Regalado together with the team from the Laboratorio de Simulación y Modelado Matemático for the CIIIMA Congress \citep{lopez2025ciiima}.
+
+	
+	
+	\bibliography{references}
+	
+\end{document}
